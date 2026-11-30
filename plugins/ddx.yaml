@@ -3,7 +3,7 @@ kind: Plugin
 metadata:
   name: ddx
 spec:
-  version: "v0.0.2"
+  version: "v0.0.4"
   homepage: https://github.com/AdrienneCohea/kubectl-ddx
   shortDescription: Differential diagnosis for unhealthy Kubernetes workloads
   description: |
@@ -16,8 +16,8 @@ spec:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-linux-amd64.tar.gz
-      sha256: "c93806d6ce8be91b0f7572db0150db709a5c4130777d09de52dad405c4a92e05"
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.4/kubectl-ddx-v0.0.4-linux-amd64.tar.gz
+      sha256: "a6f5ec5b420b2c70cd9664d8f594350041e4c83aca7493c58c84110be2ad46ca"
       files:
         - from: kubectl-ddx
           to: .
@@ -28,8 +28,8 @@ spec:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-linux-arm64.tar.gz
-      sha256: "30d1a275ac5500611ae251f38f32b552bf801df005ca41f71aff8910c6e2302c"
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.4/kubectl-ddx-v0.0.4-linux-arm64.tar.gz
+      sha256: "a207f02876a503aebd5c3aba36cff1dfb4492020575109ec3592674663a8547a"
       files:
         - from: kubectl-ddx
           to: .
@@ -40,8 +40,8 @@ spec:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-darwin-amd64.tar.gz
-      sha256: "62525331445198c49aec40658ef05814bb6b5eadbce842d28d885e3862652d6b"
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.4/kubectl-ddx-v0.0.4-darwin-amd64.tar.gz
+      sha256: "df7e0376a51d50b6fede51c22ac29a0f7f91e6181e2f947105cfc0daea5ebd42"
       files:
         - from: kubectl-ddx
           to: .
@@ -52,8 +52,8 @@ spec:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-darwin-arm64.tar.gz
-      sha256: "65ed2dc29893544977628f7b5a8d8674f06e2397f60802a23edbbbfa1857356f"
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.4/kubectl-ddx-v0.0.4-darwin-arm64.tar.gz
+      sha256: "d0a076c2128d4834d9a242ecb813a55f7d5c72a7fbf523669eac8d3abcfb4354"
       files:
         - from: kubectl-ddx
           to: .
@@ -64,8 +64,8 @@ spec:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-windows-amd64.zip
-      sha256: "5b0b58bdac807f296d2e14a9a3b52172e3b58d1e901f308cd6d76073ce27a34b"
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.4/kubectl-ddx-v0.0.4-windows-amd64.zip
+      sha256: "94f7ce9f6f14a78c72c8667172b66a66afa315ff2bbaf84ded89856faf607069"
       files:
         - from: kubectl-ddx.exe
           to: .
