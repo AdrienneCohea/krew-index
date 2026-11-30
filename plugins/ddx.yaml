@@ -1,0 +1,74 @@
+apiVersion: krew.googlecontainertools.github.com/v1alpha2
+kind: Plugin
+metadata:
+  name: ddx
+spec:
+  version: "v0.0.2"
+  homepage: https://github.com/AdrienneCohea/kubectl-ddx
+  shortDescription: Differential diagnosis for unhealthy Kubernetes workloads
+  description: |
+    kubectl-ddx inspects unhealthy Pods, ReplicaSets, and Deployments to surface
+    deterministic root-cause evidence in one command—including FailedCreate
+    admission/quota/webhook blocks, scheduling failures, probe-triggered kills
+    versus OOMKills, container crash logs, and optional handoff to a local LLM CLI.
+  platforms:
+    - selector:
+        matchLabels:
+          os: linux
+          arch: amd64
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-linux-amd64.tar.gz
+      sha256: "c93806d6ce8be91b0f7572db0150db709a5c4130777d09de52dad405c4a92e05"
+      files:
+        - from: kubectl-ddx
+          to: .
+        - from: LICENSE
+          to: .
+      bin: kubectl-ddx
+    - selector:
+        matchLabels:
+          os: linux
+          arch: arm64
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-linux-arm64.tar.gz
+      sha256: "30d1a275ac5500611ae251f38f32b552bf801df005ca41f71aff8910c6e2302c"
+      files:
+        - from: kubectl-ddx
+          to: .
+        - from: LICENSE
+          to: .
+      bin: kubectl-ddx
+    - selector:
+        matchLabels:
+          os: darwin
+          arch: amd64
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-darwin-amd64.tar.gz
+      sha256: "62525331445198c49aec40658ef05814bb6b5eadbce842d28d885e3862652d6b"
+      files:
+        - from: kubectl-ddx
+          to: .
+        - from: LICENSE
+          to: .
+      bin: kubectl-ddx
+    - selector:
+        matchLabels:
+          os: darwin
+          arch: arm64
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-darwin-arm64.tar.gz
+      sha256: "65ed2dc29893544977628f7b5a8d8674f06e2397f60802a23edbbbfa1857356f"
+      files:
+        - from: kubectl-ddx
+          to: .
+        - from: LICENSE
+          to: .
+      bin: kubectl-ddx
+    - selector:
+        matchLabels:
+          os: windows
+          arch: amd64
+      uri: https://github.com/AdrienneCohea/kubectl-ddx/releases/download/v0.0.2/kubectl-ddx-v0.0.2-windows-amd64.zip
+      sha256: "5b0b58bdac807f296d2e14a9a3b52172e3b58d1e901f308cd6d76073ce27a34b"
+      files:
+        - from: kubectl-ddx.exe
+          to: .
+        - from: LICENSE
+          to: .
+      bin: kubectl-ddx.exe
